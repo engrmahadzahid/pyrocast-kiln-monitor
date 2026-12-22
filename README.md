@@ -1,8 +1,5 @@
 # PyroCast — Predictive Kiln Topology (Prototype)
 
-[[https://zenodo.org/badge/DOI/10.5281/zenodo.25484311.svg]](https://doi.org/10.5281/zenodo.25484311)
-[[https://img.shields.io/badge/License-MIT-blue.svg]](LICENSE)
-
 A lightweight, browser-based prototype for early **clinker snowman buildup** detection, burning zone temperature (BZT) soft-sensing, and fault-tolerant monitoring on dry-process precalciner cement rotary kilns.
 
 ### Quick Links
